@@ -6,9 +6,10 @@ The deployed site was run through the official W3C validators.
 
 ## HTML — validator.w3.org
 
-**Result: Document checking completed. No errors or warnings to show.**
+**Result:
+ Document checking completed. No errors or warnings to show.**
 
-(drag html-validator-results.png here)
+<img width="1224" height="608" alt="html-validator-results" src="https://github.com/user-attachments/assets/457052ba-ca8e-4687-a45a-4f7fcb8f51c5" />
 
 The only messages returned were 4 **informational** notices about trailing slashes on self-closing void elements (`<meta ... />`, `<link ... />`) — these are not errors; the validator explicitly says the trailing slash "has no effect." This is just how Vite/React's build output formats void tags.
 
