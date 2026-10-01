@@ -23,4 +23,4 @@ This project was developed with assistance from Claude (Anthropic), an AI coding
 - Wrote the image-fallback utility in `src/utils/images.js` that swaps a hotlinked product photo back to the generated placeholder if it ever fails to load
 - Diagnosed and fixed a Vite asset-path bug (`base: './'` in `vite.config.js`) needed for the site to work when hosted under a GCS bucket subpath
 
-I reviewed the generated code, tested it in the browser, and contributed to the overall UI design and layout, helped set up the basic shop structure, organized and filled out the product data in the JSON file, and worked on the multi-page setup and navigation between the different sections of the site..
+I reviewed the generated code, tested it in the browser, and contributed to the overall UI design and layout, helped set up the basic shop structure, organized and filled out the product data in the JSON file, and worked on the multiple routed views and navigation between the different sections of the site.
